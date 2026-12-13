@@ -2,7 +2,7 @@
 
 I collect Hackintosh guides, hardware tests and release archives for the Hackintosh España community.
 
-> **Credit belongs to the original creators.** Start with the [author and source directory](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md). Each guide identifies the developers, writers and community contributors behind the work.
+> **Credit belongs to the original creators.** Start with the [author and source directory](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md). See [source matches and license notices](https://github.com/kaoskinkae/kaoskinkae/blob/main/SOURCES.md). Each guide identifies the developers, writers and community contributors behind the work.
 
 [20 guides](#project-index) · [Kext history](#kext-archive) · [Changelog](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHANGELOG.md) · [21 ZIP checksums](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md) · [YouTube](https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw)
 
