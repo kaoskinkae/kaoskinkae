@@ -8,6 +8,9 @@ I collect Hackintosh guides, hardware tests and release archives for the Hackint
 
 **Start here** · [Identify your hardware](https://github.com/kaoskinkae/hackintosh-info) · [Map USB ports](https://github.com/kaoskinkae/USBInjectAll) · [Set up Intel Wi-Fi](https://github.com/kaoskinkae/Intel-AX210-on-Sonoma-Sequoia-Tahoe) · [Trace a display](https://github.com/kaoskinkae/Framebuffer-connector-type-Hex-value-Connection-type-Associated-monitor)
 
+**Collection snapshot · 2026-12-13**  
+GitHub recorded 6,451 downloads across 21 ZIP files at the time of review. [AMFIPass](https://github.com/kaoskinkae/AMFIPass) accounted for 4,843 and [USBInjectAll](https://github.com/kaoskinkae/USBInjectAll) for 1,365. These totals count file downloads, including repeat requests.
+
 ## Kext archive
 
 Browse the files from oldest to newest. Each history lists the version inside the bundle, the archived file date and the GitHub upload date.
@@ -19,6 +22,8 @@ Browse the files from oldest to newest. Each history lists the version inside th
 | [GenericAHCIPort](https://github.com/kaoskinkae/GenericAHCIPort#kext-history) | [1.0.0](https://github.com/kaoskinkae/GenericAHCIPort/releases/tag/1.0.0) |
 
 ## Recent updates
+
+- 2026-12-13 · [English system report and audio detection improvements](https://github.com/kaoskinkae/hackintosh-info/commit/6803c2e57b37dc964f5b5f66d0539fda28724a90)
 
 - 2026-12-13 · [Map AMD Radeon display connectors](https://github.com/kaoskinkae/Framebuffer-connector-type-Hex-value-Connection-type-Associated-monitor/commit/e2c85d3b0b9f02bc6e80f355b57d49ce63544982)
 - 2026-12-01 · [Carillon with a custom AIFF file](https://github.com/kaoskinkae/carillon-Sequoia-/commit/7a7675cb4ade4648f8080af15da506c46d1de8c5)
@@ -78,7 +83,7 @@ Each topic starts with the most broadly useful guides. **Activity** links to the
 
 | Project | Activity | Upload |
 | --- | --- | --- |
-| [Read a Hackintosh system report](https://github.com/kaoskinkae/hackintosh-info) | [2025-05-07](https://github.com/kaoskinkae/hackintosh-info/commit/e1ea7da3eb1ab69222c13c34f06cd0d3fbdfb002) | [2025-05-08](https://github.com/kaoskinkae/hackintosh-info/releases/tag/1.2) |
+| [Read a Hackintosh system report](https://github.com/kaoskinkae/hackintosh-info) | [2026-12-13](https://github.com/kaoskinkae/hackintosh-info/commit/6803c2e57b37dc964f5b5f66d0539fda28724a90) | [2025-05-08](https://github.com/kaoskinkae/hackintosh-info/releases/tag/1.2) |
 | [Localize ESP Mounter Pro](https://github.com/kaoskinkae/ESP-Mounter-translate) | [2025-04-26](https://github.com/kaoskinkae/ESP-Mounter-translate/commit/10eac762c031e85362949b2f33b7b75bb7ae65d8) | — |
 | [Carillon with a custom AIFF file](https://github.com/kaoskinkae/carillon-Sequoia-) | [2026-12-01](https://github.com/kaoskinkae/carillon-Sequoia-/commit/7a7675cb4ade4648f8080af15da506c46d1de8c5) | [2025-04-04](https://github.com/kaoskinkae/carillon-Sequoia-/releases/tag/1.0) |
 | [Carillon with the Nicoswd executable](https://github.com/kaoskinkae/Hackintosh-Chime-Boot-Sound) | [2026-12-01](https://github.com/kaoskinkae/Hackintosh-Chime-Boot-Sound/commit/0268497d9a7f1c1b0e70193d501fedfa6827ebad) | [2025-04-17](https://github.com/kaoskinkae/Hackintosh-Chime-Boot-Sound/releases/tag/v1.1b) |
