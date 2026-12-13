@@ -19,6 +19,8 @@ GitHub recorded 6,527 downloads across 21 ZIP files at the time of review. [AMFI
 
 ## Spanish localization
 
+[Hackintool 5.0.13 · Spanish localization review](https://github.com/kaoskinkae/Hackintool-es) · [Upstream request #262](https://github.com/benbaker76/Hackintool/issues/262)
+
 [PlistEdit Pro 1.10 · Community translation and official inclusion request](https://github.com/kaoskinkae/PlistEdit-Pro-es) · [Instalación en castellano](https://github.com/kaoskinkae/PlistEdit-Pro-es/blob/main/INSTALACION.md)
 
 [MaciASL 1.6.5 · Language pack and all 15 upstream releases](https://github.com/kaoskinkae/MaciASL-es) · [Instalación en castellano](https://github.com/kaoskinkae/MaciASL-es/blob/main/INSTALACION.md) · [Upstream proposal](https://github.com/acidanthera/MaciASL/pull/21)
