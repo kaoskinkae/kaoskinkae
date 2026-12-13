@@ -60,7 +60,7 @@ Thanks to the **Hackintosh Spain** contributor who explained the paired XHC rena
 
 ## [How to Rename OpenCore Boot Entries Without Changing Your Drive Name](https://github.com/kaoskinkae/rename-OpenCore-)
 
-The **[InsanelyMac community](https://insanelymac.com)** originally documented this labeling technique. **Acidanthera** maintains [OpenCore](https://github.com/acidanthera/OpenCorePkg).
+The **[InsanelyMac community](https://www.insanelymac.com/forum/)** originally documented this labeling technique. **Acidanthera** maintains [OpenCore](https://github.com/acidanthera/OpenCorePkg).
 
 ## [Password rejected after upgrading to macOS Tahoe](https://github.com/kaoskinkae/After-upgrading-to-macOS-Tahoe)
 
