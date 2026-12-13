@@ -6,7 +6,7 @@ This directory separates original development from the examples, translations an
 
 ## NativeDisplayBrightness
 
-[Bensge](https://github.com/Bensge/NativeDisplayBrightness) created the application using code from [ddcctl](https://github.com/kfix/ddcctl) and [DDC-CI-Tools](https://github.com/jontaylor/DDC-CI-Tools-for-OS-X). [Tahoe display notes](https://github.com/kaoskinkae/kaoskinkae/blob/main/NativeDisplayBrightness.md)
+[Bensge](https://github.com/Bensge/NativeDisplayBrightness) created the application using code from [ddcctl](https://github.com/kfix/ddcctl) and [DDC-CI-Tools](https://github.com/jontaylor/DDC-CI-Tools-for-OS-X). [Tahoe display notes](https://github.com/kaoskinkae/NativeDisplayBrightness-Info)
 
 ## Audio and Wi-Fi · Original developers
 
@@ -52,7 +52,7 @@ These entries are informational. The creators publish their own files, requireme
 
 ## [Adding a kext repository to Hackintool](https://github.com/kaoskinkae/hackintool-kexts)
 
-**headkaze (Ben Baker)** develops [Hackintool](https://github.com/benbaker76/Hackintool). **aluveitie** created [RadeonSensor](https://github.com/aluveitie/RadeonSensor) using temperature code from **Slice’s RadeonMonitor**. [Project history, ChefKiss successor and GPU coverage](https://github.com/kaoskinkae/hackintool-kexts/blob/main/RadeonSensor.md). This walkthrough shows how to add the latter to a local copy of the former.
+**headkaze (Ben Baker)** develops [Hackintool](https://github.com/benbaker76/Hackintool). **aluveitie** created [RadeonSensor](https://github.com/aluveitie/RadeonSensor) using temperature code from **Slice’s RadeonMonitor**. [Project history, ChefKiss successor and GPU coverage](https://github.com/kaoskinkae/RadeonSensor-Info). This walkthrough shows how to add the latter to a local copy of the former.
 
 ## [Hackintosh system report](https://github.com/kaoskinkae/hackintosh-info)
 
