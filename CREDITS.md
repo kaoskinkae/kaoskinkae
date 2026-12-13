@@ -4,6 +4,16 @@ This directory separates original development from the examples, translations an
 
 [Source matches and license notices](./SOURCES.md)
 
+## Audio and Wi-Fi · Original developers
+
+These entries are informational. The creators publish their own files, requirements and support information.
+
+| Project | Developer | Contribution |
+| --- | --- | --- |
+| [SimpleHDA](https://github.com/laobamac/SimpleHDA) | [laobamac](https://github.com/laobamac) | HDA audio for macOS Tahoe and later, with AppleALC layouts and a generic VoodooHDA backend. [Component credits](https://github.com/laobamac/SimpleHDA/blob/main/NOTICE.md) |
+| [SimpleBCM](https://github.com/laobamac/SimpleBCM) | [laobamac](https://github.com/laobamac) | Broadcom Wi-Fi integration through OpenCore. The project acknowledges wireless archives from OpenCore Legacy Patcher. [Component credits](https://github.com/laobamac/SimpleBCM/blob/main/NOTICE.md) |
+| [HDAUniversal](https://olarila.com/topic/46593-hdauniversal-applehda-like-audio-kext-for-macos-tahoe-and-hackintosh-systems/) | [Daniel Maldonado (MaLd0n)](https://github.com/MaLd0n) · [Olarila](https://olarila.com/profile/2-mald0n/) | Independent audio driver for Tahoe. Daniel acknowledges AppleALC, VoodooHDA and the community’s hardware testing. [Olarila file index](https://olarila.com/files/?dir=macOS-Applications/HDA-Universal) |
+
 ## [AMFIPass 1.4.1](https://github.com/kaoskinkae/AMFIPass)
 
 **Dhinak G.** created AMFIPass. The three archived bundles identify `com.dhinakg.AMFIPass` and carry his 2022–2023 copyright notice. **Acidanthera** maintains [Lilu](https://github.com/acidanthera/Lilu). This page catalogs the builds and their versions.
