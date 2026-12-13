@@ -4,6 +4,9 @@
 
 ## 2026-12-13 · Documentation and tools
 
+- Added creator credits, package details and checksum links to all 21 release descriptions. The tags, publication dates and downloadable assets are unchanged.
+- Matched five USBInjectAll builds to [Sniki and daliansky releases](./SOURCES.md#usbinjectall-source-matches). No two release ZIPs share the same SHA-256 digest.
+
 - Added an [English system report](https://github.com/kaoskinkae/hackintosh-info/blob/main/hack-info.sh) and [fixture tests](https://github.com/kaoskinkae/hackintosh-info/blob/main/test.sh). Missing audio information no longer stops the report. The Spanish 1.2 ZIP is unchanged.
 - Reviewed 58 AML entries representing 23 distinct tables. All 23 disassembled and recompiled with iASL 20200925 without errors or warnings. The SATA source reproduced the released AML byte for byte. Offline checks do not establish hardware compatibility.
 - Documented the fixed register address in SSDT-EHCx_OFF, the RP05 and DTGP dependencies in the Intel 3165 example and the scope of the GPRW rename in the AX210 guide.
