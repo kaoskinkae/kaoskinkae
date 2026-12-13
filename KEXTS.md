@@ -1,4 +1,4 @@
-# Kext sources · Hackintosh España
+# Kext sources · kaoskinkae
 
 **Credit goes to the developers linked below.** These links open their own release pages. The comparison uses the versions recorded in the [KGP reference EFI](https://github.com/kaoskinkae/Enabling-Intel-Wireless-3165-Wi-Fi-Tahoe/releases/tag/v1.1.5) and stable releases checked on 2026-12-13. A higher version does not establish compatibility with your hardware or macOS build.
 
