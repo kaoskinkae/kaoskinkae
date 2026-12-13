@@ -4,6 +4,11 @@
 
 ## 2026-12-13 · Documentation and tools
 
+- Added an [English system report](https://github.com/kaoskinkae/hackintosh-info/blob/main/hack-info.sh) and [fixture tests](https://github.com/kaoskinkae/hackintosh-info/blob/main/test.sh). Missing audio information no longer stops the report. The Spanish 1.2 ZIP is unchanged.
+- Reviewed 58 AML entries representing 23 distinct tables. All 23 disassembled and recompiled with iASL 20200925 without errors or warnings. The SATA source reproduced the released AML byte for byte. Offline checks do not establish hardware compatibility.
+- Documented the fixed register address in SSDT-EHCx_OFF, the RP05 and DTGP dependencies in the Intel 3165 example and the scope of the GPRW rename in the AX210 guide.
+- Added social previews for all 20 guides. Release download counters cover every version in the corresponding repository.
+
 - Added source credits at the top of each guide and preserved the original license files.
 - Published a [read-only Radeon connector report](https://github.com/kaoskinkae/Framebuffer-connector-type-Hex-value-Connection-type-Associated-monitor/blob/main/radeon-ports.sh) and checked the six connector mappings with simulated input.
 - Matched the Carillon audio path to the shipped launch daemon and corrected the SSDT-8086 download reference.
