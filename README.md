@@ -19,7 +19,9 @@ GitHub recorded 6,527 downloads across 21 ZIP files at the time of review. [AMFI
 
 ## Project notes
 
-Five independent references. Original developers host the files and support discussions.
+Six independent references with links to developers and archives.
+
+- [IORegistryExplorer · Tahoe crashes, five archived packages and alternatives](https://github.com/kaoskinkae/IORegistryExplorer-Info)
 
 - [SimpleHDA · HDA audio](https://github.com/kaoskinkae/SimpleHDA-Info) and [SimpleBCM · Broadcom Wi-Fi](https://github.com/kaoskinkae/SimpleBCM-Info) by [laobamac](https://github.com/laobamac)
 - [HDAUniversal · Audio on macOS Tahoe](https://github.com/kaoskinkae/HDAUniversal-Info) by [Daniel Maldonado (MaLd0n)](https://github.com/MaLd0n)
