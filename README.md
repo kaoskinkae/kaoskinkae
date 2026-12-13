@@ -1,14 +1,14 @@
-![kaoskinkae · Hackintosh España · OpenCore and macOS field notes](https://raw.githubusercontent.com/kaoskinkae/kaoskinkae/main/assets/banner.svg)
+![kaoskinkae · OpenCore and macOS field notes](https://raw.githubusercontent.com/kaoskinkae/kaoskinkae/main/assets/banner.svg)
 
-I collect Hackintosh guides, hardware tests and release archives for the Hackintosh España community.
+I document OpenCore setups, test hardware with macOS and maintain a collection of Hackintosh guides and release archives.
 
 > **Credit belongs to the original creators.** Start with the [author and source directory](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md). See [source matches and license notices](https://github.com/kaoskinkae/kaoskinkae/blob/main/SOURCES.md). Each guide identifies the developers, writers and community contributors behind the work.
 
-[20 guides](#project-index) · [Kext history](#kext-archive) · [Changelog](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHANGELOG.md) · [21 ZIP checksums](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md) · [YouTube](https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw)
+[20 guides](#project-index) · [Kext history](#kext-archive) · [Changelog](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHANGELOG.md) · [21 ZIP checksums](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md)
 
-[Explore Hackintosh España](https://kaoskinkae.github.io/) · [Kext catalog](https://kaoskinkae.github.io/#kexts) · [Package versions and SHA-256](https://github.com/kaoskinkae/kaoskinkae/blob/main/KEXTS.md)
+[Browse the guide catalog](https://kaoskinkae.github.io/) · [Kext catalog](https://kaoskinkae.github.io/#kexts) · [Package versions and SHA-256](https://github.com/kaoskinkae/kaoskinkae/blob/main/KEXTS.md)
 
-[Audio & Wi-Fi · laobamac and Daniel Maldonado](https://kaoskinkae.github.io/#creators) · [Videos](https://kaoskinkae.github.io/#videos) · [Verify a ZIP locally](https://kaoskinkae.github.io/verify.html)
+[Audio & Wi-Fi · laobamac and Daniel Maldonado](https://kaoskinkae.github.io/#creators) · [Verify a ZIP locally](https://kaoskinkae.github.io/verify.html)
 
 **Start here** · [Identify your hardware](https://github.com/kaoskinkae/hackintosh-info) · [Map USB ports](https://github.com/kaoskinkae/USBInjectAll) · [Set up Intel Wi-Fi](https://github.com/kaoskinkae/Intel-AX210-on-Sonoma-Sequoia-Tahoe) · [Trace a display](https://github.com/kaoskinkae/Framebuffer-connector-type-Hex-value-Connection-type-Associated-monitor)
 
