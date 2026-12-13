@@ -1,4 +1,4 @@
-# Hackintosh España · Collection history
+# kaoskinkae · Collection history
 
 [Original authors and sources](./CREDITS.md) · [SHA-256 checksums](./CHECKSUMS.md)
 
