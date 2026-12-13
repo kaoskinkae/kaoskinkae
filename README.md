@@ -8,10 +8,12 @@ I collect Hackintosh guides, hardware tests and release archives for the Hackint
 
 [Explore Hackintosh España](https://kaoskinkae.github.io/) · [Kext catalog](https://kaoskinkae.github.io/#kexts) · [Package versions and SHA-256](https://github.com/kaoskinkae/kaoskinkae/blob/main/KEXTS.md)
 
+[Audio & Wi-Fi · laobamac and Daniel Maldonado](https://kaoskinkae.github.io/#creators) · [Videos](https://kaoskinkae.github.io/#videos) · [Verify a ZIP locally](https://kaoskinkae.github.io/verify.html)
+
 **Start here** · [Identify your hardware](https://github.com/kaoskinkae/hackintosh-info) · [Map USB ports](https://github.com/kaoskinkae/USBInjectAll) · [Set up Intel Wi-Fi](https://github.com/kaoskinkae/Intel-AX210-on-Sonoma-Sequoia-Tahoe) · [Trace a display](https://github.com/kaoskinkae/Framebuffer-connector-type-Hex-value-Connection-type-Associated-monitor)
 
 **Collection snapshot · 2026-12-13**  
-GitHub recorded 6,451 downloads across 21 ZIP files at the time of review. [AMFIPass](https://github.com/kaoskinkae/AMFIPass) accounted for 4,843 and [USBInjectAll](https://github.com/kaoskinkae/USBInjectAll) for 1,365. These totals count file downloads, including repeat requests.
+GitHub recorded 6,527 downloads across 21 ZIP files at the time of review. [AMFIPass](https://github.com/kaoskinkae/AMFIPass) accounted for 4,865 and [USBInjectAll](https://github.com/kaoskinkae/USBInjectAll) for 1,384. These totals count file downloads, including repeat requests.
 
 ## Kext archive
 
