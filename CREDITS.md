@@ -4,6 +4,10 @@ This directory separates original development from the examples, translations an
 
 [Source matches and license notices](./SOURCES.md)
 
+## NativeDisplayBrightness
+
+[Bensge](https://github.com/Bensge/NativeDisplayBrightness) created the application using code from [ddcctl](https://github.com/kfix/ddcctl) and [DDC-CI-Tools](https://github.com/jontaylor/DDC-CI-Tools-for-OS-X). [Tahoe display notes](https://github.com/kaoskinkae/kaoskinkae/blob/main/NativeDisplayBrightness.md)
+
 ## Audio and Wi-Fi · Original developers
 
 These entries are informational. The creators publish their own files, requirements and support information.
