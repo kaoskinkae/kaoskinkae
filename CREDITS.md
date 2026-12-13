@@ -48,7 +48,7 @@ These entries are informational. The creators publish their own files, requireme
 
 ## [Adding a kext repository to Hackintool](https://github.com/kaoskinkae/hackintool-kexts)
 
-**headkaze (Ben Baker)** develops [Hackintool](https://github.com/benbaker76/Hackintool). **aluveitie** publishes [RadeonSensor](https://github.com/aluveitie/RadeonSensor). This walkthrough shows how to add the latter to a local copy of the former.
+**headkaze (Ben Baker)** develops [Hackintool](https://github.com/benbaker76/Hackintool). **aluveitie** created [RadeonSensor](https://github.com/aluveitie/RadeonSensor) using temperature code from **Slice’s RadeonMonitor**. [Project history, ChefKiss successor and GPU coverage](https://github.com/kaoskinkae/hackintool-kexts/blob/main/RadeonSensor.md). This walkthrough shows how to add the latter to a local copy of the former.
 
 ## [Hackintosh system report](https://github.com/kaoskinkae/hackintosh-info)
 
