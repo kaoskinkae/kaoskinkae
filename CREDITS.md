@@ -4,6 +4,10 @@ This directory separates original development from the examples, translations an
 
 [Source matches and license notices](./SOURCES.md)
 
+## MaciASL
+
+[Acidanthera](https://github.com/acidanthera/MaciASL) maintains the [original MaciASL project by phpdev32](https://sourceforge.net/projects/maciasl/). [Spanish translation by kaoskinkae](https://github.com/kaoskinkae/MaciASL-es) · [Proposed contribution](https://github.com/acidanthera/MaciASL/pull/21).
+
 ## IORegistryExplorer
 
 Apple develops IORegistryExplorer. [utopia-team](https://github.com/utopia-team/IORegistryExplorer) and [vulgo](https://github.com/vulgo/IORegistryExplorer) preserved historical packages. [Tahoe crash notes and archive index](https://github.com/kaoskinkae/IORegistryExplorer-Info)
