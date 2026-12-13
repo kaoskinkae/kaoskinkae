@@ -9,8 +9,22 @@ This inventory covers the 20 guides and the 21 release ZIPs reviewed on 2026-12-
 | Work | Evidence | What to check before sharing |
 | --- | --- | --- |
 | [Intel AX210 guide](https://github.com/kaoskinkae/Intel-AX210-on-Sonoma-Sequoia-Tahoe) | [MIT notice](https://github.com/kaoskinkae/Intel-AX210-on-Sonoma-Sequoia-Tahoe/blob/main/LICENSE) © 2023 Emilio P Egido | Retain the copyright and permission notice. Check the linked drivers separately. |
-| [USBInjectAll](https://github.com/kaoskinkae/USBInjectAll) | The repository includes [GPL v2 text](https://github.com/kaoskinkae/USBInjectAll/blob/main/License). The bundle credits RehabMan. The Tahoe release also credits CorpNewt. | Match each of the six binaries to its corresponding source and applicable terms. The [original project](https://github.com/RehabMan/OS-X-USB-Inject-All) and [daliansky archive](https://github.com/daliansky/OS-X-USB-Inject-All) are research leads. Neither link identifies the exact source for every build. |
+| [USBInjectAll](https://github.com/kaoskinkae/USBInjectAll) | The repository includes [GPL v2 text](https://github.com/kaoskinkae/USBInjectAll/blob/main/License). The bundle credits RehabMan. The Tahoe release also credits CorpNewt. | Five matching releases and their tagged sources are listed [below](#usbinjectall-source-matches). The Tahoe build still needs a source match. |
 | [SSDT-SATA](https://github.com/kaoskinkae/SSDT-SATA) | The file named [License](https://github.com/kaoskinkae/SSDT-SATA/blob/main/License) acknowledges Dortania. The ZIP includes both DSL and AML. | The acknowledgment contains no license terms. Confirm the source and terms for this adaptation. |
+
+## USBInjectAll source matches
+
+For each version below, the executable, `Info.plist` and `CodeResources` have matching SHA-256 hashes in both packages. For Sniki, the match is the **Release** build. The Debug executable differs. The linked C++ files retain **RehabMan’s** copyright and specify GPL version 2 or later.
+
+| Version | Matching upstream package | Tagged source | License header |
+| --- | --- | --- | --- |
+| 0.7.5 | [Sniki release](https://github.com/Sniki/OS-X-USB-Inject-All/releases/tag/v0.7.5) | [Source tree](https://github.com/Sniki/OS-X-USB-Inject-All/tree/v0.7.5) | [USBInjectAll.cpp](https://github.com/Sniki/OS-X-USB-Inject-All/blob/v0.7.5/USBInjectAll/USBInjectAll.cpp) |
+| 0.7.6 | [daliansky release](https://github.com/daliansky/OS-X-USB-Inject-All/releases/tag/v0.7.6) | [Source tree](https://github.com/daliansky/OS-X-USB-Inject-All/tree/v0.7.6) | [USBInjectAll.cpp](https://github.com/daliansky/OS-X-USB-Inject-All/blob/v0.7.6/USBInjectAll/USBInjectAll.cpp) |
+| 0.7.7 | [daliansky release](https://github.com/daliansky/OS-X-USB-Inject-All/releases/tag/v0.7.7) | [Source tree](https://github.com/daliansky/OS-X-USB-Inject-All/tree/v0.7.7) | [USBInjectAll.cpp](https://github.com/daliansky/OS-X-USB-Inject-All/blob/v0.7.7/USBInjectAll/USBInjectAll.cpp) |
+| 0.7.8 | [daliansky release](https://github.com/daliansky/OS-X-USB-Inject-All/releases/tag/v0.7.8) | [Source tree](https://github.com/daliansky/OS-X-USB-Inject-All/tree/v0.7.8) | [USBInjectAll.cpp](https://github.com/daliansky/OS-X-USB-Inject-All/blob/v0.7.8/USBInjectAll/USBInjectAll.cpp) |
+| 0.8.0 | [daliansky release](https://github.com/daliansky/OS-X-USB-Inject-All/releases/tag/v0.8.0) | [Source tree](https://github.com/daliansky/OS-X-USB-Inject-All/tree/v0.8.0) | [USBInjectAll.cpp](https://github.com/daliansky/OS-X-USB-Inject-All/blob/v0.8.0/USBInjectAll/USBInjectAll.cpp) |
+
+The comparisons establish matching packaged files. No reproducible build was performed. For **1.0.0**, the precise source revision for the Tahoe package and its companion `XHCI-unsupported.kext` remains unverified.
 
 ## Other release files
 
