@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="77" viewBox="0 0 1000 154" role="img" aria-labelledby="title">
-<title id="title">kaoskinkae · YouTube · Hackintosh España — More than a club...</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="99" viewBox="0 0 1000 198" role="img" aria-labelledby="title">
+<title id="title">kaoskinkae · YouTube · Hackintosh España — More than a club... · There are other worlds, but they are in this one. — After Ignaz Paul Vital Troxler</title>
 <defs>
 <linearGradient id="fade"><stop stop-color="#89919b" stop-opacity="0"/><stop offset=".5" stop-color="#89919b" stop-opacity=".85"/><stop offset="1" stop-color="#89919b" stop-opacity="0"/></linearGradient>
 <radialGradient id="mist"><stop stop-color="#9098a0" stop-opacity=".10"/><stop offset="1" stop-color="#319aab" stop-opacity="0"/></radialGradient>
-<style>text,.mark{fill:#59616b;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif} @media(prefers-color-scheme:dark){text,.mark{fill:#adb5bf}}</style>
+<style>text,.mark{fill:#59616b;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif} @media(prefers-color-scheme:dark){text,.mark{fill:#adb5bf}}.quote text{fill:#737d87}@media(prefers-color-scheme:dark){.quote text{fill:#bdc5ce}}</style>
 </defs>
 <ellipse cx="500" cy="77" rx="495" ry="76" fill="url(#mist)"/>
 <path d="M25 14H975" stroke="url(#fade)" stroke-width="2"/>
@@ -16,4 +16,4 @@
 <path class="mark" fill-rule="evenodd" d="M491 46h24q7 0 7 7v12q0 7-7 7h-24q-7 0-7-7V53q0-7 7-7ZM500 53v12l10-6Z"/>
 <text x="535" y="69" font-size="28" font-weight="500">YouTube · Hackintosh España</text>
 <text x="500" y="116" font-style="italic" font-size="26" letter-spacing="2" text-anchor="middle" opacity=".86">More than a club...</text>
-</g></svg>
+</g><g class="quote" text-anchor="middle" font-size="22"><text x="500" y="154" font-style="italic">“There are other worlds, but they are in this one.”</text><text x="500" y="183">— After Ignaz Paul Vital Troxler</text></g></svg>
