@@ -4,6 +4,10 @@ This directory separates original development from the examples, translations an
 
 [Source matches and license notices](./SOURCES.md)
 
+## IORegistryExplorer
+
+Apple develops IORegistryExplorer. [utopia-team](https://github.com/utopia-team/IORegistryExplorer) and [vulgo](https://github.com/vulgo/IORegistryExplorer) preserved historical packages. [Tahoe crash notes and archive index](https://github.com/kaoskinkae/IORegistryExplorer-Info)
+
 ## NativeDisplayBrightness
 
 [Bensge](https://github.com/Bensge/NativeDisplayBrightness) created the application using code from [ddcctl](https://github.com/kfix/ddcctl) and [DDC-CI-Tools](https://github.com/jontaylor/DDC-CI-Tools-for-OS-X). [Tahoe display notes](https://github.com/kaoskinkae/NativeDisplayBrightness-Info)
