@@ -17,10 +17,15 @@ I document OpenCore setups, test hardware with macOS and maintain a collection o
 **Collection snapshot · 2026-12-13**  
 GitHub recorded 6,527 downloads across 21 ZIP files at the time of review. [AMFIPass](https://github.com/kaoskinkae/AMFIPass) accounted for 4,865 and [USBInjectAll](https://github.com/kaoskinkae/USBInjectAll) for 1,384. These totals count file downloads, including repeat requests.
 
-## Display notes
+## Project notes
 
-- [NativeDisplayBrightness · Frozen brightness indicator on macOS Tahoe 26](https://github.com/kaoskinkae/kaoskinkae/blob/main/NativeDisplayBrightness.md)
-- [RadeonSensor · RX 560 on Tahoe, GPU list and release history](https://github.com/kaoskinkae/hackintool-kexts/blob/main/RadeonSensor.md)
+Five independent references. Original developers host the files and support discussions.
+
+- [SimpleHDA · HDA audio](https://github.com/kaoskinkae/SimpleHDA-Info) and [SimpleBCM · Broadcom Wi-Fi](https://github.com/kaoskinkae/SimpleBCM-Info) by [laobamac](https://github.com/laobamac)
+- [HDAUniversal · Audio on macOS Tahoe](https://github.com/kaoskinkae/HDAUniversal-Info) by [Daniel Maldonado (MaLd0n)](https://github.com/MaLd0n)
+
+- [NativeDisplayBrightness · Frozen brightness indicator on macOS Tahoe 26](https://github.com/kaoskinkae/NativeDisplayBrightness-Info)
+- [RadeonSensor · RX 560 on Tahoe, GPU list and release history](https://github.com/kaoskinkae/RadeonSensor-Info)
 
 ## Kext archive
 
