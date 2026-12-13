@@ -65,7 +65,7 @@ These entries are informational. The creators publish their own files, requireme
   
   SHA-256 `78418daa11f620012fc53ba68cbd643c2642a45f2f96c594fd01aaf2bc68fe2b`
 
-[RadeonSensor authors, RX 560 report, GPU compatibility and release history](https://github.com/kaoskinkae/hackintool-kexts/blob/main/RadeonSensor.md)
+[RadeonSensor authors, RX 560 report, GPU compatibility and release history](https://github.com/kaoskinkae/RadeonSensor-Info)
 
 ### [ChefKissInc/SMCRadeonSensors · 2.4.0](https://git.chefkiss.dev/AppleHax/SMCRadeonSensors/releases/tag/2.4.0)
 
