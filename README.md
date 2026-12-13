@@ -6,6 +6,8 @@ I collect Hackintosh guides, hardware tests and release archives for the Hackint
 
 [20 guides](#project-index) · [Kext history](#kext-archive) · [Changelog](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHANGELOG.md) · [21 ZIP checksums](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md) · [YouTube](https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw)
 
+[Explore Hackintosh España](https://kaoskinkae.github.io/) · [Kext catalog](https://kaoskinkae.github.io/#kexts) · [Package versions and SHA-256](https://github.com/kaoskinkae/kaoskinkae/blob/main/KEXTS.md)
+
 **Start here** · [Identify your hardware](https://github.com/kaoskinkae/hackintosh-info) · [Map USB ports](https://github.com/kaoskinkae/USBInjectAll) · [Set up Intel Wi-Fi](https://github.com/kaoskinkae/Intel-AX210-on-Sonoma-Sequoia-Tahoe) · [Trace a display](https://github.com/kaoskinkae/Framebuffer-connector-type-Hex-value-Connection-type-Associated-monitor)
 
 **Collection snapshot · 2026-12-13**  
