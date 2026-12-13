@@ -11,6 +11,16 @@
 
 VirtualSMC includes SMCProcessor and SMCSuperIO. Compare those plugins together. The archive reports higher versions than the stable release pages for **CryptexFixup** (1.0.6 vs 1.0.5), **RTCMemoryFixup** (1.0.8 vs 1.0.7) and **IntelBluetoothFirmware / IntelBTPatcher** (2.5.0 vs 2.4.0). Check the build origin before changing them.
 
+## Audio and Wi-Fi · Original developers
+
+These entries are informational. The creators publish their own files, requirements and support information.
+
+| Project | Developer | Contribution |
+| --- | --- | --- |
+| [SimpleHDA](https://github.com/laobamac/SimpleHDA) | [laobamac](https://github.com/laobamac) | HDA audio for macOS Tahoe and later, with AppleALC layouts and a generic VoodooHDA backend. [Component credits](https://github.com/laobamac/SimpleHDA/blob/main/NOTICE.md) |
+| [SimpleBCM](https://github.com/laobamac/SimpleBCM) | [laobamac](https://github.com/laobamac) | Broadcom Wi-Fi integration through OpenCore. The project acknowledges wireless archives from OpenCore Legacy Patcher. [Component credits](https://github.com/laobamac/SimpleBCM/blob/main/NOTICE.md) |
+| [HDAUniversal](https://olarila.com/topic/46593-hdauniversal-applehda-like-audio-kext-for-macos-tahoe-and-hackintosh-systems/) | [Daniel Maldonado (MaLd0n)](https://github.com/MaLd0n) · [Olarila](https://olarila.com/profile/2-mald0n/) | Independent audio driver for Tahoe. Daniel acknowledges AppleALC, VoodooHDA and the community’s hardware testing. [Olarila file index](https://olarila.com/files/?dir=macOS-Applications/HDA-Universal) |
+
 ## Stable packages reviewed
 
 ### [acidanthera/Lilu · 1.7.2](https://github.com/acidanthera/Lilu/releases/tag/1.7.2)
