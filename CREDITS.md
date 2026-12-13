@@ -4,6 +4,10 @@ This directory separates original development from the examples, translations an
 
 [Source matches and license notices](./SOURCES.md)
 
+## PlistEdit Pro
+
+[Fat Cat Software](https://www.fatcatsoftware.com/plisteditpro/) develops and publishes PlistEdit Pro. [Independent Spanish localization and inclusion request](https://github.com/kaoskinkae/PlistEdit-Pro-es) by kaoskinkae.
+
 ## MaciASL
 
 [Acidanthera](https://github.com/acidanthera/MaciASL) maintains the [original MaciASL project by phpdev32](https://sourceforge.net/projects/maciasl/). [Spanish translation by kaoskinkae](https://github.com/kaoskinkae/MaciASL-es) · [Proposed contribution](https://github.com/acidanthera/MaciASL/pull/21).
