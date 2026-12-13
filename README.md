@@ -12,6 +12,8 @@ I document OpenCore setups, test hardware with macOS and maintain a collection o
 
 **Start here** · [Identify your hardware](https://github.com/kaoskinkae/hackintosh-info) · [Map USB ports](https://github.com/kaoskinkae/USBInjectAll) · [Set up Intel Wi-Fi](https://github.com/kaoskinkae/Intel-AX210-on-Sonoma-Sequoia-Tahoe) · [Trace a display](https://github.com/kaoskinkae/Framebuffer-connector-type-Hex-value-Connection-type-Associated-monitor)
 
+<sub>611 GitHub views across 20 repositories · Last 14 days · Dec 13, 2026</sub>
+
 **Collection snapshot · 2026-12-13**  
 GitHub recorded 6,527 downloads across 21 ZIP files at the time of review. [AMFIPass](https://github.com/kaoskinkae/AMFIPass) accounted for 4,865 and [USBInjectAll](https://github.com/kaoskinkae/USBInjectAll) for 1,384. These totals count file downloads, including repeat requests.
 
