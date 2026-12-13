@@ -2,13 +2,15 @@
 
 This directory separates original development from the examples, translations and release archives collected by kaoskinkae. Please carry the original credits and license notices forward when sharing a project.
 
+[Source matches and license notices](./SOURCES.md)
+
 ## [AMFIPass 1.4.1](https://github.com/kaoskinkae/AMFIPass)
 
 **Dhinak G.** created AMFIPass. The three archived bundles identify `com.dhinakg.AMFIPass` and carry his 2022–2023 copyright notice. **Acidanthera** maintains [Lilu](https://github.com/acidanthera/Lilu). This page catalogs the builds and their versions.
 
 ## [USBInjectAll](https://github.com/kaoskinkae/USBInjectAll)
 
-**[RehabMan](https://github.com/RehabMan/OS-X-USB-Inject-All)** created USBInjectAll. The bundled extension retains his 2015 copyright notice. The Tahoe release also credits **CorpNewt**. **daliansky** maintains the [project archive](https://github.com/daliansky/OS-X-USB-Inject-All) referenced below. See the [license text](https://github.com/kaoskinkae/USBInjectAll/blob/main/License).
+**[RehabMan](https://github.com/RehabMan/OS-X-USB-Inject-All)** created USBInjectAll. The bundled extension retains his 2015 copyright notice. The Tahoe release also credits **CorpNewt**. **[Sniki](https://github.com/Sniki/OS-X-USB-Inject-All/releases/tag/v0.7.5)** published the matching 0.7.5 release build. **daliansky** maintains the [project archive](https://github.com/daliansky/OS-X-USB-Inject-All) referenced below. See the [license text](https://github.com/kaoskinkae/USBInjectAll/blob/main/License).
 
 ## [GenericAHCIPort for the Gigabyte GA-Z77X-D3H](https://github.com/kaoskinkae/GenericAHCIPort)
 
