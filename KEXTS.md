@@ -65,6 +65,14 @@ These entries are informational. The creators publish their own files, requireme
   
   SHA-256 `78418daa11f620012fc53ba68cbd643c2642a45f2f96c594fd01aaf2bc68fe2b`
 
+[RadeonSensor authors, RX 560 report, GPU compatibility and release history](https://github.com/kaoskinkae/hackintool-kexts/blob/main/RadeonSensor.md)
+
+### [ChefKissInc/SMCRadeonSensors · 2.4.0](https://git.chefkiss.dev/AppleHax/SMCRadeonSensors/releases/tag/2.4.0)
+
+- `SMCRadeonSensors-2.4.0-RELEASE.zip` · SMCRadeonSensors · successor project
+  
+  SHA-256 `9a6fd44185b2f51f0c91981c28dd4372a53fef64164dd1e4790c42cf39a97da0`
+
 ### [aluveitie/RadeonSensor · 0.3.3](https://github.com/aluveitie/RadeonSensor/releases/tag/0.3.3)
 
 - `RadeonSensor-0.3.3.zip` · RadeonSensor, SMCRadeonGPU
