@@ -1,6 +1,10 @@
-# kaoskinkae
+![kaoskinkae · Hackintosh España · OpenCore and macOS field notes](https://raw.githubusercontent.com/kaoskinkae/kaoskinkae/main/assets/banner.svg)
 
-I document the Hackintosh configurations I use, from Haswell sleep issues to Intel Wi-Fi on macOS Tahoe. My guides include hardware details, screenshots and examples you can compare with your own setup.
+I collect Hackintosh guides, hardware tests and release archives for the Hackintosh España community.
+
+> **Credit belongs to the original creators.** Start with the [author and source directory](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md). Each guide identifies the developers, writers and community contributors behind the work.
+
+[20 guides](#project-index) · [Kext history](#kext-archive) · [21 ZIP checksums](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md) · [YouTube](https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw)
 
 **Start here** · [Identify your hardware](https://github.com/kaoskinkae/hackintosh-info) · [Map USB ports](https://github.com/kaoskinkae/USBInjectAll) · [Set up Intel Wi-Fi](https://github.com/kaoskinkae/Intel-AX210-on-Sonoma-Sequoia-Tahoe) · [Trace a display](https://github.com/kaoskinkae/Framebuffer-connector-type-Hex-value-Connection-type-Associated-monitor)
 
@@ -82,3 +86,5 @@ Each topic starts with the most broadly useful guides. **Activity** links to the
 ## Reporting a result
 
 Include your motherboard, CPU, GPU, macOS build and OpenCore version. Describe what changed and how you tested it. Remove serial numbers, UUIDs and recovery keys from screenshots and logs before sharing.
+
+[![GitHub · kaoskinkae | YouTube · Hackintosh España — More than a club...](https://raw.githubusercontent.com/kaoskinkae/kaoskinkae/main/assets/signature.svg)](https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw)
