@@ -127,4 +127,6 @@ Each topic starts with the most broadly useful guides. **Activity** links to the
 
 Include your motherboard, CPU, GPU, macOS build and OpenCore version. Describe what changed and how you tested it. Remove serial numbers, UUIDs and recovery keys from screenshots and logs before sharing.
 
+<sub>☕ If you find my guides and translations helpful, you can [buy me a coffee](https://www.paypal.com/donate/?cmd=_s-xclick&hosted_button_id=9YX8C7R8U6Z6J&source=url).</sub>
+
 [![GitHub · kaoskinkae | YouTube · Hackintosh España — More than a club...](https://raw.githubusercontent.com/kaoskinkae/kaoskinkae/main/assets/signature.svg)](https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw)
