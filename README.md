@@ -21,6 +21,8 @@ GitHub recorded 6,527 downloads across 21 ZIP files at the time of review. [AMFI
 
 [DiffMerge · Spanish translation and plist comparison](https://github.com/kaoskinkae/DiffMerge-es)
 
+[Icnspack-Builder by chris1111 · Spanish edition](https://github.com/kaoskinkae/Icnspack-Builder-es)
+
 [PlistEdit Pro 1.10 · Community translation and official inclusion request](https://github.com/kaoskinkae/PlistEdit-Pro-es) · [Instalación en castellano](https://github.com/kaoskinkae/PlistEdit-Pro-es/blob/main/INSTALACION.md)
 
 [MaciASL 1.6.5 · Language pack and all 15 upstream releases](https://github.com/kaoskinkae/MaciASL-es) · [Instalación en castellano](https://github.com/kaoskinkae/MaciASL-es/blob/main/INSTALACION.md) · [Upstream proposal](https://github.com/acidanthera/MaciASL/pull/21)
