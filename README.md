@@ -8,6 +8,8 @@ I document OpenCore setups, test hardware with macOS and maintain a collection o
 
 [Browse the guide catalog](https://kaoskinkae.github.io/) · [Kext catalog](https://kaoskinkae.github.io/#kexts) · [Package versions and SHA-256](https://github.com/kaoskinkae/kaoskinkae/blob/main/KEXTS.md)
 
+[Compare five HDA drivers · benefits, drawbacks, EFI vs PKG and downloads](https://github.com/kaoskinkae/Hackintosh-Audio-Guide)
+
 [Audio & Wi-Fi · laobamac and Daniel Maldonado](https://kaoskinkae.github.io/#creators) · [Verify a ZIP locally](https://kaoskinkae.github.io/verify.html)
 
 **Start here** · [Identify your hardware](https://github.com/kaoskinkae/hackintosh-info) · [Map USB ports](https://github.com/kaoskinkae/USBInjectAll) · [Set up Intel Wi-Fi](https://github.com/kaoskinkae/Intel-AX210-on-Sonoma-Sequoia-Tahoe) · [Trace a display](https://github.com/kaoskinkae/Framebuffer-connector-type-Hex-value-Connection-type-Associated-monitor)
