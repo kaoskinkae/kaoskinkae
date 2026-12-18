@@ -16,7 +16,7 @@
 
 ## Software downloads
 
-We prepared the Spanish translations for **MaciASL**, **PlistEdit Pro** and **IORegistryExplorer**. Each ZIP contains language resources or tools to use with the original software.
+We prepared the Spanish translations for **MaciASL**, **PlistEdit Pro** and **IORegistryExplorer**. Each ZIP contains language resources or tools to use with the original software. These translations are independent community contributions. Each application remains subject to its original license.
 
 | Program | Version | Original developer | Package | Download |
 | --- | --- | --- | --- | --- |
