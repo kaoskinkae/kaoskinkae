@@ -8,7 +8,7 @@ Hast du eine Lösung gefunden oder eine Konfiguration getestet? Teile deine Erge
 
 ## Unsere spanischen Übersetzungen
 
-Wir haben diese Übersetzungen für die Originalprogramme erstellt.
+Unsere Übersetzungen sind unabhängige Beiträge der Community. Für jedes Programm gelten die ursprünglichen Lizenzbedingungen.
 
 - **[MaciASL](https://github.com/kaoskinkae/MaciASL-Localization) 1.6.5** · phpdev32 & Acidanthera  
   [Sprachpaket ↓ ZIP](https://github.com/kaoskinkae/MaciASL-Localization/releases/download/es-1.6.5-r1/MaciASL-1.6.5.zip)
