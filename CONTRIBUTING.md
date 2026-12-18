@@ -1,4 +1,4 @@
-# [English](#en) · [Español](#es) · [Português](#pt) · [Français](#fr) · [Italiano](#it) · [Deutsch](#de)
+# [🇬🇧 English](#en) · [🇪🇸 Español](#es) · [🇵🇹 Português](#pt) · [🇫🇷 Français](#fr) · [🇮🇹 Italiano](#it) · [🇩🇪 Deutsch](#de)
 
 <a name="en"></a>
 
