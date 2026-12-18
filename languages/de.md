@@ -6,6 +6,17 @@
 
 Hast du eine Lösung gefunden oder eine Konfiguration getestet? Teile deine Ergebnisse und verlinke die Originalarbeit, damit alle Beteiligten Anerkennung bekommen.
 
+## Unsere spanischen Übersetzungen
+
+Wir haben diese Übersetzungen für die Originalprogramme erstellt.
+
+- **[MaciASL](https://github.com/kaoskinkae/MaciASL-Localization) 1.6.5** · phpdev32 & Acidanthera  
+  [Sprachpaket ↓ ZIP](https://github.com/kaoskinkae/MaciASL-Localization/releases/download/es-1.6.5-r1/MaciASL-1.6.5.zip)
+- **[PlistEdit Pro](https://github.com/kaoskinkae/PlistEdit-Pro) 1.10** · Fat Cat Software  
+  [Sprachpaket ↓ ZIP](https://github.com/kaoskinkae/PlistEdit-Pro/releases/download/es-1.10-r1/PlistEdit-Pro-1.10.zip)
+- **[IORegistryExplorer](https://github.com/kaoskinkae/IORegistryExplorer) 3.0.2** (Beta 1) · Apple  
+  [Lokaler Generator ↓ ZIP](https://github.com/kaoskinkae/IORegistryExplorer/releases/download/v3.0.2-beta1/IORegistryExplorer-3.0.2-beta1.zip)
+
 **[Anleitungen](https://github.com/kaoskinkae/kaoskinkae/blob/main/CATALOG.md#project-index)　·　[Kexts](https://github.com/kaoskinkae/kaoskinkae/blob/main/CATALOG.md#kext-archive)　·　[Software](https://github.com/kaoskinkae/kaoskinkae/blob/main/CATALOG.md#software-downloads)**  
 <sub>Katalog auf Englisch</sub>
 
