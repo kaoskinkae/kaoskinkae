@@ -16,16 +16,16 @@
 
 ## Software downloads
 
-Community translations for macOS. Each ZIP contains language resources or tools to use with the original software.
+We prepared the Spanish translations for **MaciASL**, **PlistEdit Pro** and **IORegistryExplorer**. Each ZIP contains language resources or tools to use with the original software.
 
 | Program | Version | Original developer | Package | Download |
 | --- | --- | --- | --- | --- |
+| [MaciASL](https://github.com/kaoskinkae/MaciASL-Localization) | [1.6.5](https://github.com/kaoskinkae/MaciASL-Localization/releases/tag/es-1.6.5-r1) | phpdev32 and Acidanthera | Language pack | [ZIP](https://github.com/kaoskinkae/MaciASL-Localization/releases/download/es-1.6.5-r1/MaciASL-1.6.5.zip) |
+| [PlistEdit Pro](https://github.com/kaoskinkae/PlistEdit-Pro) | [1.10](https://github.com/kaoskinkae/PlistEdit-Pro/releases/tag/es-1.10-r1) | Fat Cat Software | Language pack | [ZIP](https://github.com/kaoskinkae/PlistEdit-Pro/releases/download/es-1.10-r1/PlistEdit-Pro-1.10.zip) |
+| [IORegistryExplorer](https://github.com/kaoskinkae/IORegistryExplorer) | [3.0.2-beta1](https://github.com/kaoskinkae/IORegistryExplorer/releases/tag/v3.0.2-beta1) | Apple | Local generator | [ZIP](https://github.com/kaoskinkae/IORegistryExplorer/releases/download/v3.0.2-beta1/IORegistryExplorer-3.0.2-beta1.zip) |
 | [DiffMerge](https://github.com/kaoskinkae/DiffMerge) | [5.0.0-dev](https://github.com/kaoskinkae/DiffMerge/releases/tag/v5.0.0-dev) | SourceGear | Catalog, patch and plist helper | [ZIP](https://github.com/kaoskinkae/DiffMerge/releases/download/v5.0.0-dev/DiffMerge-5.0.0-dev.zip) |
 | [ShowHide](https://github.com/kaoskinkae/ShowHide) | [1.0](https://github.com/kaoskinkae/ShowHide/releases/tag/v1.0) | JLRoman | Local generator | [ZIP](https://github.com/kaoskinkae/ShowHide/releases/download/v1.0/ShowHide-1.0.zip) |
 | [Icnspack-Builder](https://github.com/kaoskinkae/Icnspack-Builder) | [1.0](https://github.com/kaoskinkae/Icnspack-Builder/releases/tag/v1.0) | chris1111 | Resources and build scripts | [ZIP](https://github.com/kaoskinkae/Icnspack-Builder/releases/download/v1.0/Icnspack-Builder-1.0.zip) |
-| [IORegistryExplorer](https://github.com/kaoskinkae/IORegistryExplorer) | [3.0.2-beta1](https://github.com/kaoskinkae/IORegistryExplorer/releases/tag/v3.0.2-beta1) | Apple | Local generator | [ZIP](https://github.com/kaoskinkae/IORegistryExplorer/releases/download/v3.0.2-beta1/IORegistryExplorer-3.0.2-beta1.zip) |
-| [MaciASL](https://github.com/kaoskinkae/MaciASL-Localization) | [1.6.5](https://github.com/kaoskinkae/MaciASL-Localization/releases/tag/es-1.6.5-r1) | phpdev32 and Acidanthera | Language pack | [ZIP](https://github.com/kaoskinkae/MaciASL-Localization/releases/download/es-1.6.5-r1/MaciASL-1.6.5.zip) |
-| [PlistEdit Pro](https://github.com/kaoskinkae/PlistEdit-Pro) | [1.10](https://github.com/kaoskinkae/PlistEdit-Pro/releases/tag/es-1.10-r1) | Fat Cat Software | Language pack | [ZIP](https://github.com/kaoskinkae/PlistEdit-Pro/releases/download/es-1.10-r1/PlistEdit-Pro-1.10.zip) |
 
 [MaciASL upstream proposal](https://github.com/acidanthera/MaciASL/pull/21) · [PlistEdit Pro inclusion status](https://github.com/kaoskinkae/PlistEdit-Pro#official-inclusion)
 
