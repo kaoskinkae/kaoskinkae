@@ -6,60 +6,60 @@ On macOS, run `shasum -a 256 "/path/to/download.zip"` and compare the entire res
 
 ## AMFIPass
 
-[v1.3.1 · AMFIPass.kext.zip](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.3.1)
-
-```text
-24e092dc0a0d70289d800c8607e53e46b87d8d0ccdf6218f4dcc0ab18fc86a12
-```
-
-[v1.4.0 · AMFIPass.kext.zip](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.0)
-
-```text
-562237a525cf8d755b564a70586c562e6846f5ec9dcc189e30796031af0ffffb
-```
-
-[v1.4.1 · AMFIPass.kext.zip](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.1)
+[v1.4.1 · AMFIPass-1.4.1-RELEASE.zip](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.1)
 
 ```text
 07b266145906db41f4b13a7938fbb173ea28888cc1fa65f84417f8820adc961e
 ```
 
+[v1.4.0 · AMFIPass-1.4.0-RELEASE.zip](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.0)
+
+```text
+562237a525cf8d755b564a70586c562e6846f5ec9dcc189e30796031af0ffffb
+```
+
+[v1.3.1 · AMFIPass-1.3.1-RELEASE.zip](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.3.1)
+
+```text
+24e092dc0a0d70289d800c8607e53e46b87d8d0ccdf6218f4dcc0ab18fc86a12
+```
+
 ## USBInjectAll
 
-[v0.7.5 · USBInjectAll.kext.zip](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.5)
+[v1.0.0 · USBInjectAll-1.0.0-RELEASE.zip](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v1.0.0)
 
 ```text
-38c2f1c9f5f72031a57b953d5b4141096b803e8011f04b8d68351b1931618644
+fe077f46e1deb53ebfaf991825d19d625a33da4fa59147e960ce5b2465a857b6
 ```
 
-[v0.7.6 · USBInjectAll.zip](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.6)
-
-```text
-3fbca54f80971b29324799efa6743904599f6438805beabf8ad11bf2d79286b7
-```
-
-[v0.7.7 · USBInjectAll.kext.zip](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.7)
-
-```text
-b84d74cc8c38ffe3368bd5cb9922f6e2fedf48a8cd54e8a24eb0d633bf39cd59
-```
-
-[v0.7.8 · USBInjectAll.kext.zip](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.8)
-
-```text
-fb2820e7bf84737484e1edae1313e816dd3536ac21f337f13ac4685055f9e13d
-```
-
-[v0.8.0 · USBInjectAll.kext.zip](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.8.0)
+[v0.8.0 · USBInjectAll-0.8.0-RELEASE.zip](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.8.0)
 
 ```text
 5451df88b524da67a935c21a55305663ffa1c4c8a443f309f24f3fb98f102f9b
 ```
 
-[v1.0.0 · USBInjectAll2.kext.zip](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v1.0.0)
+[v0.7.8 · USBInjectAll-0.7.8-RELEASE.zip](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.8)
 
 ```text
-fe077f46e1deb53ebfaf991825d19d625a33da4fa59147e960ce5b2465a857b6
+fb2820e7bf84737484e1edae1313e816dd3536ac21f337f13ac4685055f9e13d
+```
+
+[v0.7.7 · USBInjectAll-0.7.7-RELEASE.zip](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.7)
+
+```text
+b84d74cc8c38ffe3368bd5cb9922f6e2fedf48a8cd54e8a24eb0d633bf39cd59
+```
+
+[v0.7.6 · USBInjectAll-0.7.6-RELEASE.zip](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.6)
+
+```text
+3fbca54f80971b29324799efa6743904599f6438805beabf8ad11bf2d79286b7
+```
+
+[v0.7.5 · USBInjectAll-0.7.5-RELEASE.zip](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.5)
+
+```text
+38c2f1c9f5f72031a57b953d5b4141096b803e8011f04b8d68351b1931618644
 ```
 
 ## carillon-Sequoia-
@@ -80,7 +80,7 @@ fe077f46e1deb53ebfaf991825d19d625a33da4fa59147e960ce5b2465a857b6
 
 ## GenericAHCIPort
 
-[1.0.0 · GenericAHCIPort.kext.zip](https://github.com/kaoskinkae/GenericAHCIPort/releases/tag/1.0.0)
+[1.0.0 · GenericAHCIPort-1.0.0-RELEASE.zip](https://github.com/kaoskinkae/GenericAHCIPort/releases/tag/1.0.0)
 
 ```text
 18cf2a1ff4264e867a402767bb73f234b9fe35c249ce1f1702178d825caf439f
