@@ -1,6 +1,6 @@
 ![kaoskinkae · OpenCore and macOS field notes](https://raw.githubusercontent.com/kaoskinkae/kaoskinkae/main/assets/banner.svg)
 
-<sub>[English](https://github.com/kaoskinkae/kaoskinkae/blob/main/README.md) · [Español](https://github.com/kaoskinkae/kaoskinkae/blob/main/languages/es.md) · **Português** · [Français](https://github.com/kaoskinkae/kaoskinkae/blob/main/languages/fr.md) · [Italiano](https://github.com/kaoskinkae/kaoskinkae/blob/main/languages/it.md) · [Deutsch](https://github.com/kaoskinkae/kaoskinkae/blob/main/languages/de.md)</sub>
+<sub>[🇬🇧 English](https://github.com/kaoskinkae/kaoskinkae/blob/main/README.md) · [🇪🇸 Español](https://github.com/kaoskinkae/kaoskinkae/blob/main/languages/es.md) · **🇵🇹 Português** · [🇫🇷 Français](https://github.com/kaoskinkae/kaoskinkae/blob/main/languages/fr.md) · [🇮🇹 Italiano](https://github.com/kaoskinkae/kaoskinkae/blob/main/languages/it.md) · [🇩🇪 Deutsch](https://github.com/kaoskinkae/kaoskinkae/blob/main/languages/de.md)</sub>
 
 **[Criadores e colaboradores](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md)** · **[Enviar uma sugestão](https://github.com/kaoskinkae/kaoskinkae/issues/new)** · [Como contribuir](https://github.com/kaoskinkae/kaoskinkae/blob/main/CONTRIBUTING.md#pt)
 
