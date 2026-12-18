@@ -6,6 +6,17 @@
 
 Found a fix or tested a setup? Share your results and link to the original work so everyone gets credit.
 
+## Our Spanish translations
+
+We prepared these community translations for use with the original apps.
+
+- **[MaciASL](https://github.com/kaoskinkae/MaciASL-Localization) 1.6.5** · phpdev32 & Acidanthera  
+  [Language pack ↓ ZIP](https://github.com/kaoskinkae/MaciASL-Localization/releases/download/es-1.6.5-r1/MaciASL-1.6.5.zip)
+- **[PlistEdit Pro](https://github.com/kaoskinkae/PlistEdit-Pro) 1.10** · Fat Cat Software  
+  [Language pack ↓ ZIP](https://github.com/kaoskinkae/PlistEdit-Pro/releases/download/es-1.10-r1/PlistEdit-Pro-1.10.zip)
+- **[IORegistryExplorer](https://github.com/kaoskinkae/IORegistryExplorer) 3.0.2** (Beta 1) · Apple  
+  [Local generator ↓ ZIP](https://github.com/kaoskinkae/IORegistryExplorer/releases/download/v3.0.2-beta1/IORegistryExplorer-3.0.2-beta1.zip)
+
 **[Guides](https://github.com/kaoskinkae/kaoskinkae/blob/main/CATALOG.md#project-index)　·　[Kexts](https://github.com/kaoskinkae/kaoskinkae/blob/main/CATALOG.md#kext-archive)　·　[Software](https://github.com/kaoskinkae/kaoskinkae/blob/main/CATALOG.md#software-downloads)**
 
 <sub>611 GitHub views across 20 repositories · 14 days ending Dec 13, 2026</sub>
