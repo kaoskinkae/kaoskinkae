@@ -2,7 +2,7 @@
 
 <sub>[English](https://github.com/kaoskinkae/kaoskinkae/blob/main/README.md) · [Español](https://github.com/kaoskinkae/kaoskinkae/blob/main/languages/es.md) · [Português](https://github.com/kaoskinkae/kaoskinkae/blob/main/languages/pt.md) · [Français](https://github.com/kaoskinkae/kaoskinkae/blob/main/languages/fr.md) · **Italiano** · [Deutsch](https://github.com/kaoskinkae/kaoskinkae/blob/main/languages/de.md)</sub>
 
-**[Autori e collaboratori](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md)** · **[Invia una proposta](https://github.com/kaoskinkae/kaoskinkae/issues/new)**
+**[Autori e collaboratori](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md)** · **[Invia una proposta](https://github.com/kaoskinkae/kaoskinkae/issues/new)** · [Come contribuire](https://github.com/kaoskinkae/kaoskinkae/blob/main/CONTRIBUTING.md#it)
 
 Hai trovato una soluzione o provato una configurazione? Condividi i risultati e aggiungi un link al lavoro originale per dare il giusto riconoscimento agli autori.
 
