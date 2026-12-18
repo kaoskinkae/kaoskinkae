@@ -4,7 +4,7 @@ This directory separates original development from the examples, translations an
 
 [Source matches and license notices](./SOURCES.md)
 
-**How to contribute** · [English](https://github.com/kaoskinkae/kaoskinkae/blob/main/CONTRIBUTING.md#en) · [Español](https://github.com/kaoskinkae/kaoskinkae/blob/main/CONTRIBUTING.md#es) · [Português](https://github.com/kaoskinkae/kaoskinkae/blob/main/CONTRIBUTING.md#pt) · [Français](https://github.com/kaoskinkae/kaoskinkae/blob/main/CONTRIBUTING.md#fr) · [Italiano](https://github.com/kaoskinkae/kaoskinkae/blob/main/CONTRIBUTING.md#it) · [Deutsch](https://github.com/kaoskinkae/kaoskinkae/blob/main/CONTRIBUTING.md#de)
+**How to contribute** · [🇬🇧 English](https://github.com/kaoskinkae/kaoskinkae/blob/main/CONTRIBUTING.md#en) · [🇪🇸 Español](https://github.com/kaoskinkae/kaoskinkae/blob/main/CONTRIBUTING.md#es) · [🇵🇹 Português](https://github.com/kaoskinkae/kaoskinkae/blob/main/CONTRIBUTING.md#pt) · [🇫🇷 Français](https://github.com/kaoskinkae/kaoskinkae/blob/main/CONTRIBUTING.md#fr) · [🇮🇹 Italiano](https://github.com/kaoskinkae/kaoskinkae/blob/main/CONTRIBUTING.md#it) · [🇩🇪 Deutsch](https://github.com/kaoskinkae/kaoskinkae/blob/main/CONTRIBUTING.md#de)
 
 ## PlistEdit Pro
 
