@@ -16,6 +16,8 @@
 
 ## Software downloads
 
+**[Compare 16 EFI mounting tools](https://github.com/kaoskinkae/MagicEFIPlus/blob/main/COMPARISON.md)** · [MagicEFI Plus](https://github.com/kaoskinkae/MagicEFIPlus) · OpenCore workflows, Tahoe compatibility and the Finder Preboot warning · 8 languages
+
 We prepared the Spanish translations for **MaciASL**, **PlistEdit Pro** and **IORegistryExplorer**. Each ZIP contains language resources or tools to use with the original software. These translations are independent community contributions. Each application remains subject to its original license.
 
 | Program | Version | Original developer | Package | Download |
