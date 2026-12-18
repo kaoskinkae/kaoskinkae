@@ -8,7 +8,7 @@ Found a fix or tested a setup? Share your results and link to the original work 
 
 ## Our Spanish translations
 
-We prepared these community translations for use with the original apps.
+Our translations are independent community contributions. Each app remains subject to its original license.
 
 - **[MaciASL](https://github.com/kaoskinkae/MaciASL-Localization) 1.6.5** · phpdev32 & Acidanthera  
   [Language pack ↓ ZIP](https://github.com/kaoskinkae/MaciASL-Localization/releases/download/es-1.6.5-r1/MaciASL-1.6.5.zip)
