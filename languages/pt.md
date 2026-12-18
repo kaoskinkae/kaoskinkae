@@ -17,6 +17,8 @@ Nossas traduções são contribuições independentes da comunidade. Cada aplica
 - **[IORegistryExplorer](https://github.com/kaoskinkae/IORegistryExplorer) 3.0.2** (Beta 1) · Apple  
   [Gerador local ↓ ZIP](https://github.com/kaoskinkae/IORegistryExplorer/releases/download/v3.0.2-beta1/IORegistryExplorer-3.0.2-beta1.zip)
 
+<sub>Pedimos à [Acidanthera (MaciASL)](https://github.com/acidanthera/MaciASL/pull/21) e à [Fat Cat Software (PlistEdit Pro)](https://github.com/kaoskinkae/PlistEdit-Pro#official-inclusion) que incluam as traduções para o espanhol em futuras versões oficiais. Ainda aguardamos as duas respostas.</sub>
+
 **[Guias](https://github.com/kaoskinkae/kaoskinkae/blob/main/CATALOG.md#project-index)　·　[Kexts](https://github.com/kaoskinkae/kaoskinkae/blob/main/CATALOG.md#kext-archive)　·　[Programas](https://github.com/kaoskinkae/kaoskinkae/blob/main/CATALOG.md#software-downloads)**  
 <sub>Catálogo em inglês</sub>
 
