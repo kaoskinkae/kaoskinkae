@@ -43,12 +43,12 @@ Six independent references with links to developers and archives.
 
 ## Kext archive
 
-Browse the files from oldest to newest. Each history lists the version inside the bundle, the archived file date and the GitHub upload date.
+Each project lists the newest archived version first. Each history lists the version inside the bundle, the archived file date and the GitHub upload date.
 
 | Project | Versions in this collection |
 | --- | --- |
-| [USBInjectAll](https://github.com/kaoskinkae/USBInjectAll#kext-history) | [v0.7.5](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.5) → [v0.7.6](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.6) → [v0.7.7](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.7) → [v0.7.8](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.8) → [v0.8.0](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.8.0) → [v1.0.0](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v1.0.0) |
-| [AMFIPass](https://github.com/kaoskinkae/AMFIPass#kext-history) | [v1.3.1](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.3.1) → [v1.4.0](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.0) → [v1.4.1](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.1) |
+| [USBInjectAll](https://github.com/kaoskinkae/USBInjectAll#kext-history) | [v1.0.0](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v1.0.0) → [v0.8.0](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.8.0) → [v0.7.8](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.8) → [v0.7.7](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.7) → [v0.7.6](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.6) → [v0.7.5](https://github.com/kaoskinkae/USBInjectAll/releases/tag/v0.7.5) |
+| [AMFIPass](https://github.com/kaoskinkae/AMFIPass#kext-history) | [v1.4.1](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.1) → [v1.4.0](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.4.0) → [v1.3.1](https://github.com/kaoskinkae/AMFIPass/releases/tag/v1.3.1) |
 | [GenericAHCIPort](https://github.com/kaoskinkae/GenericAHCIPort#kext-history) | [1.0.0](https://github.com/kaoskinkae/GenericAHCIPort/releases/tag/1.0.0) |
 
 ## Recent updates
