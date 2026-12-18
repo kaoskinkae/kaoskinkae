@@ -1,0 +1,16 @@
+![kaoskinkae · OpenCore and macOS field notes](https://raw.githubusercontent.com/kaoskinkae/kaoskinkae/main/assets/banner.svg)
+
+<sub>[English](https://github.com/kaoskinkae/kaoskinkae/blob/main/README.md) · [Español](https://github.com/kaoskinkae/kaoskinkae/blob/main/languages/es.md) · [Português](https://github.com/kaoskinkae/kaoskinkae/blob/main/languages/pt.md) · [Français](https://github.com/kaoskinkae/kaoskinkae/blob/main/languages/fr.md) · **Italiano** · [Deutsch](https://github.com/kaoskinkae/kaoskinkae/blob/main/languages/de.md)</sub>
+
+**[Autori e collaboratori](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md)** · **[Invia una proposta](https://github.com/kaoskinkae/kaoskinkae/issues/new)**
+
+Hai trovato una soluzione o provato una configurazione? Condividi i risultati e aggiungi un link al lavoro originale per dare il giusto riconoscimento agli autori.
+
+**[Guide](https://github.com/kaoskinkae/kaoskinkae/blob/main/CATALOG.md#project-index)　·　[Kexts](https://github.com/kaoskinkae/kaoskinkae/blob/main/CATALOG.md#kext-archive)　·　[Programmi](https://github.com/kaoskinkae/kaoskinkae/blob/main/CATALOG.md#software-downloads)**  
+<sub>Catalogo in inglese</sub>
+
+<sub>611 visualizzazioni su 20 repository GitHub · 14 giorni fino al 13 dicembre 2026</sub>
+
+<sub>☕ Se le mie guide e traduzioni ti sono utili, puoi [offrirmi un caffè](https://www.paypal.com/donate/?cmd=_s-xclick&hosted_button_id=9YX8C7R8U6Z6J&source=url).</sub>
+
+[![GitHub · kaoskinkae | YouTube · Hackintosh España — More than a club...](https://raw.githubusercontent.com/kaoskinkae/kaoskinkae/main/assets/signature.svg)](https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw)
