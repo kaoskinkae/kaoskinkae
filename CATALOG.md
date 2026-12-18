@@ -27,7 +27,7 @@ We prepared the Spanish translations for **MaciASL**, **PlistEdit Pro** and **IO
 | [ShowHide](https://github.com/kaoskinkae/ShowHide) | [1.0](https://github.com/kaoskinkae/ShowHide/releases/tag/v1.0) | JLRoman | Local generator | [ZIP](https://github.com/kaoskinkae/ShowHide/releases/download/v1.0/ShowHide-1.0.zip) |
 | [Icnspack-Builder](https://github.com/kaoskinkae/Icnspack-Builder) | [1.0](https://github.com/kaoskinkae/Icnspack-Builder/releases/tag/v1.0) | chris1111 | Resources and build scripts | [ZIP](https://github.com/kaoskinkae/Icnspack-Builder/releases/download/v1.0/Icnspack-Builder-1.0.zip) |
 
-[MaciASL upstream proposal](https://github.com/acidanthera/MaciASL/pull/21) · [PlistEdit Pro inclusion status](https://github.com/kaoskinkae/PlistEdit-Pro#official-inclusion)
+<sub>We asked [Acidanthera (MaciASL)](https://github.com/acidanthera/MaciASL/pull/21) and [Fat Cat Software (PlistEdit Pro)](https://github.com/kaoskinkae/PlistEdit-Pro#official-inclusion) to include the Spanish translations in future official releases. We’re still awaiting both replies.</sub>
 
 ## Project notes
 
